@@ -51,7 +51,7 @@ export default function Footer() {
             <p className="font-body text-ivory/30 text-[9px] tracking-[0.5em] uppercase -mt-1">Taste Restaurant</p>
           </div>
           <p className="font-body text-ivory/50 text-sm leading-relaxed mb-6">
-            Fine dining in the heart of New Delhi since 1996. Where every meal becomes a cherished memory.
+            Fine dining in the heart of Rewari since 1996. Where every meal becomes a cherished memory.
           </p>
           <div className="flex gap-3">
             {socialLinks.map(({ Icon, href, label }) => (
